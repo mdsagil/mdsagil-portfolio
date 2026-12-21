@@ -9,11 +9,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=portrait1">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="page-glow" aria-hidden="true"></div>
+  <div class="scenery" aria-hidden="true"><svg viewBox="0 0 1440 850" preserveAspectRatio="none"><path d="M-40 490 C390 950 820 890 1480 90"/><path d="M-40 502 C390 943 820 896 1480 107"/><path d="M-40 514 C390 936 820 902 1480 124"/><path d="M-40 526 C390 929 820 908 1480 141"/><path d="M-40 538 C390 922 820 914 1480 158"/><path d="M-40 550 C390 915 820 920 1480 175"/><path d="M-40 562 C390 908 820 926 1480 192"/><path d="M-40 574 C390 901 820 932 1480 209"/><path d="M-40 586 C390 894 820 938 1480 226"/><path d="M-40 598 C390 887 820 944 1480 243"/><path d="M-40 610 C390 880 820 950 1480 260"/><path d="M-40 622 C390 873 820 956 1480 277"/><path d="M-40 634 C390 866 820 962 1480 294"/><path d="M-40 646 C390 859 820 968 1480 311"/><path d="M-40 658 C390 852 820 974 1480 328"/><path d="M-40 670 C390 845 820 980 1480 345"/><path d="M-40 682 C390 838 820 986 1480 362"/><path d="M-40 694 C390 831 820 992 1480 379"/><path d="M-40 706 C390 824 820 998 1480 396"/><path d="M-40 718 C390 817 820 1004 1480 413"/><path d="M-40 730 C390 810 820 1010 1480 430"/><path d="M-40 742 C390 803 820 1016 1480 447"/><path d="M-40 754 C390 796 820 1022 1480 464"/><path d="M-40 766 C390 789 820 1028 1480 481"/><path d="M-40 778 C390 782 820 1034 1480 498"/><path d="M-40 790 C390 775 820 1040 1480 515"/><path d="M-40 802 C390 768 820 1046 1480 532"/><path d="M-40 814 C390 761 820 1052 1480 549"/><path d="M-40 826 C390 754 820 1058 1480 566"/></svg></div>
   <header class="topbar">
     <a class="brand" href="#home" aria-label="Md Sagil home"><span class="brand-mark">M</span><span>MD SAGIL<span class="brand-dot">.</span></span></a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -26,25 +26,13 @@
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> IT STUDENT · ASPIRING SOFTWARE ENGINEER</p>
-        <h1>Hi, I’m<br><span class="name-gradient">Md Sagil.</span></h1>
-        <p class="hero-summary">I’m learning to build useful things with code—one problem, one project, and one improvement at a time.</p>
+        <h1><span class="intro">Hi, I’m</span><span class="name-gradient">Md Sagil.</span></h1>
+        <p class="hero-summary">I build web interfaces and solve problems in C++. I’m studying Information Technology at RKGIT, Ghaziabad.</p>
         <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="button button-quiet" href="Md-Sagil-Resume.pdf" download>Download résumé ↓</a></div>
-        <div class="hero-meta"><span><b>01</b> Curious by nature</span><span><b>02</b> Learning every day</span></div>
-      </div>
-      <div class="hero-art" aria-label="Decorative code illustration">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="code-card"><div class="code-top"><span></span><span></span><span></span><small>about.cpp</small></div><pre><span class="code-purple">class</span> Developer {
-  <span class="code-purple">public</span>:
-    string name = <span class="code-green">"Md Sagil"</span>;
-    string focus = <span class="code-green">"building"</span>;
-
-    <span class="code-purple">void</span> keepLearning() {
-      <span class="code-blue">solve</span>(oneMoreProblem);
-    }
-};</pre><div class="code-footer"><span>●</span> Always in progress</div></div>
-        <div class="floating-chip chip-cpp">C++ <span>↗</span></div><div class="floating-chip chip-web">&lt;/&gt; <span>web</span></div>
-      </div>
-      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+        <div class="social-links hero-links"><a href="https://github.com/mdsagil">GitHub ↗</a><a href="https://www.linkedin.com/in/md-sagil-1b210936b/">LinkedIn ↗</a><a href="https://leetcode.com/u/mdsagil/">LeetCode ↗</a><a href="https://www.codechef.com/users/mdsagil82">CodeChef ↗</a></div>
+</div>
+<figure class="portrait"><img src="md-sagil.png" alt="Md Sagil wearing a brown jacket and white cap" fetchpriority="high"><figcaption><span class="status-dot"></span>Ghaziabad, India</figcaption></figure>
+<a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
     </section>
 
     <section class="section-wrap about-section" id="about">
@@ -53,7 +41,7 @@
     </section>
 
     <section class="section-wrap skills-section" id="skills">
-      <div class="section-heading"><p class="eyebrow">02 / MY TOOLKIT</p><h2>Tools I’m learning<br><span>to work with.</span></h2></div>
+      <div class="section-heading"><p class="eyebrow">02 / MY TOOLKIT</p><h2>My developer <span>toolkit.</span></h2></div>
       <div class="skill-grid">
         <article class="skill-card"><span class="skill-icon">01</span><h3>Programming</h3><p>C++ fundamentals, functions, loops, and problem solving.</p><div class="skill-pills"><span>C++</span><span>STL</span></div></article>
         <article class="skill-card"><span class="skill-icon">02</span><h3>Data structures & algorithms</h3><p>Practising core concepts through exercises and coding problems.</p><div class="skill-pills"><span>Arrays</span><span>Sorting</span><span>Binary search</span><span>LeetCode</span></div></article>
@@ -63,7 +51,7 @@
     </section>
 
     <section class="section-wrap projects-section" id="projects">
-      <div class="section-heading project-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects in progress<br><span>and practice.</span></h2></div><p class="section-note">Each project is a chance to practise, learn, and make the next version better.</p></div>
+      <div class="section-heading project-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Selected <span>projects.</span></h2></div><p class="section-note">Each project is a chance to practise, learn, and make the next version better.</p></div>
       <div class="project-grid">
         <article class="project-card project-stock"><div class="project-visual stock-visual"><div class="visual-label">INVENTORY / AI</div><div class="mini-dashboard"><div class="dash-top"><i></i><i></i><i></i><b>stockflow</b></div><div class="dash-content"><span>OVERVIEW</span><strong>Inventory at a glance</strong><div class="dash-stats"><i></i><i></i><i></i></div><div class="dash-chart"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div></div></div><div class="project-info"><div><p class="project-type">FULL-STACK PROJECT</p><h3>StockFlow AI</h3></div><p class="project-description">An inventory and order management project with an AI assistant integration.</p><div class="project-tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>Gemini API</span></div></div></article>
         <article class="project-card"><div class="project-visual fashion-visual"><div class="visual-label">WEB / PRACTICE</div><div class="fashion-window"><div class="fashion-nav"><b>myntra</b><span>MEN　 WOMEN　 HOME　 BEAUTY</span><i>⌕　♡　♙</i></div><div class="fashion-banner"><small>STYLE IT YOUR WAY</small><strong>FIND YOUR<br>EVERYDAY LOOK.</strong><span>EXPLORE THE COLLECTION　↗</span></div></div></div><div class="project-info"><div><p class="project-type">FRONT-END PRACTICE</p><h3>Myntra UI Clone</h3></div><p class="project-description">A practice storefront focused on recreating a familiar layout with HTML and CSS.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>Responsive UI</span></div><a class="project-footnote" href="https://github.com/mdsagil/Myntra-clone">View source on GitHub ↗</a></div></article>
@@ -71,7 +59,7 @@
       </div>
     </section>
 
-     <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><div><p class="eyebrow">04 / SAY HELLO</p><h2>Good things start<br>with a <span>conversation.</span></h2><p class="contact-copy">Connect with me on LinkedIn or explore my code on GitHub.</p></div><div class="contact-card"><span class="contact-spark">✳</span><p>PROFILES &amp; RÉSUMÉ</p><a href="Md-Sagil-Resume.pdf" download>Download résumé ↓</a><div class="social-links"><a href="https://github.com/mdsagil">GitHub ↗</a><a href="https://www.linkedin.com/in/md-sagil-1b210936b/">LinkedIn ↗</a><a href="https://leetcode.com/u/mdsagil/">LeetCode ↗</a><a href="https://www.codechef.com/users/mdsagil82">CodeChef ↗</a></div></div></div></section>
+     <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><div><p class="eyebrow">04 / SAY HELLO</p><h2>Let’s <span>connect.</span></h2><p class="contact-copy">Connect with me on LinkedIn or explore my code on GitHub.</p></div><div class="contact-card"><span class="contact-spark">✳</span><p>PROFILES &amp; RÉSUMÉ</p><a href="Md-Sagil-Resume.pdf" download>Download résumé ↓</a><div class="social-links"><a href="https://github.com/mdsagil">GitHub ↗</a><a href="https://www.linkedin.com/in/md-sagil-1b210936b/">LinkedIn ↗</a><a href="https://leetcode.com/u/mdsagil/">LeetCode ↗</a><a href="https://www.codechef.com/users/mdsagil82">CodeChef ↗</a></div></div></div></section>
   </main>
   <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">M</span><span>MD SAGIL<span class="brand-dot">.</span></span></a><span>Made with curiosity and code.</span><span>© <span id="year"></span> Md Sagil</span></footer>
 </body>
