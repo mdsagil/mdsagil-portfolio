@@ -2,7 +2,7 @@
 
 # Md Sagil | Developer portfolio
 
-[Visit my portfolio](http://www.sagil.tech/) · [View my résumé](Md-Sagil-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/md-sagil-1b210936b/)
+[Visit my portfolio](http://www.sagil.tech/) · [Vercel deployment](https://mdsagil-portfolio.vercel.app/) · [View my résumé](Md-Sagil-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/md-sagil-1b210936b/)
 
 I’m an Information Technology student at RKGIT, Ghaziabad. This site brings together my web projects, C++ practice and coding profiles.
 
