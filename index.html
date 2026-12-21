@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131b">
+  <meta name="description" content="Sagil Zulfequar — Information Technology student, C++ and web development learner.">
+  <title>Sagil Zulfequar | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Sagil home"><span class="brand-mark">S</span><span>SAGIL<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> IT STUDENT · ASPIRING SOFTWARE ENGINEER</p>
+        <h1>Hi, I’m<br><span class="name-gradient">Sagil Zulfequar.</span></h1>
+        <p class="hero-summary">I’m learning to build useful things with code—one problem, one project, and one improvement at a time.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="button button-quiet" href="#contact">Let’s connect <span>↗</span></a></div>
+        <div class="hero-meta"><span><b>01</b> Curious by nature</span><span><b>02</b> Learning every day</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card"><div class="code-top"><span></span><span></span><span></span><small>about.cpp</small></div><pre><span class="code-purple">class</span> Developer {
+  <span class="code-purple">public</span>:
+    string name = <span class="code-green">"Sagil"</span>;
+    string focus = <span class="code-green">"building"</span>;
+
+    <span class="code-purple">void</span> keepLearning() {
+      <span class="code-blue">solve</span>(oneMoreProblem);
+    }
+};</pre><div class="code-footer"><span>●</span> Always in progress</div></div>
+        <div class="floating-chip chip-cpp">C++ <span>↗</span></div><div class="floating-chip chip-web">&lt;/&gt; <span>web</span></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><h2>Learning today.<br><span>Building for tomorrow.</span></h2></div>
+      <div class="about-content"><p>I’m an Information Technology student at Raj Kumar Goel Institute of Technology, Ghaziabad. I enjoy understanding how software works and turning what I learn into small, practical projects.</p><p>Right now, I’m growing my skills in C++, data structures and algorithms, and web development. I’m looking for opportunities to learn from real problems and become a stronger software engineer.</p><div class="about-tags"><span>Ghaziabad, India</span><span>B.Tech · Information Technology</span><span>Open to learning opportunities</span></div></div>
+    </section>
+
+    <section class="section-wrap skills-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / MY TOOLKIT</p><h2>Tools I’m learning<br><span>to work with.</span></h2></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-icon">01</span><h3>Programming</h3><p>C++ fundamentals, functions, loops, and problem solving.</p><div class="skill-pills"><span>C++</span><span>STL</span></div></article>
+        <article class="skill-card"><span class="skill-icon">02</span><h3>Data structures & algorithms</h3><p>Practising core concepts through exercises and coding problems.</p><div class="skill-pills"><span>Arrays</span><span>Sorting</span><span>Binary search</span><span>LeetCode</span></div></article>
+        <article class="skill-card"><span class="skill-icon">03</span><h3>Web development</h3><p>Building responsive pages and strengthening front-end fundamentals.</p><div class="skill-pills"><span>HTML</span><span>CSS</span><span>JavaScript · learning</span></div></article>
+        <article class="skill-card"><span class="skill-icon">04</span><h3>Developer workflow</h3><p>Using version control to track changes and share my work.</p><div class="skill-pills"><span>Git</span><span>GitHub</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap projects-section" id="projects">
+      <div class="section-heading project-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects in progress<br><span>and practice.</span></h2></div><p class="section-note">Each project is a chance to practise, learn, and make the next version better.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-stock"><div class="project-visual stock-visual"><div class="visual-label">INVENTORY / AI</div><div class="mini-dashboard"><div class="dash-top"><i></i><i></i><i></i><b>stockflow</b></div><div class="dash-content"><span>OVERVIEW</span><strong>Inventory at a glance</strong><div class="dash-stats"><i></i><i></i><i></i></div><div class="dash-chart"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div></div></div><div class="project-info"><div><p class="project-type">FULL-STACK PROJECT</p><h3>StockFlow AI</h3></div><span class="project-arrow">↗</span><p class="project-description">An inventory and order management project with an AI assistant integration.</p><div class="project-tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>Gemini API</span></div><p class="project-footnote">Project details and source link can be added here.</p></div></article>
+        <article class="project-card"><div class="project-visual fashion-visual"><div class="visual-label">WEB / PRACTICE</div><div class="fashion-window"><div class="fashion-nav"><b>myntra</b><span>MEN　 WOMEN　 HOME　 BEAUTY</span><i>⌕　♡　♙</i></div><div class="fashion-banner"><small>STYLE IT YOUR WAY</small><strong>FIND YOUR<br>EVERYDAY LOOK.</strong><span>EXPLORE THE COLLECTION　↗</span></div></div></div><div class="project-info"><div><p class="project-type">FRONT-END PRACTICE</p><h3>Myntra UI Clone</h3></div><span class="project-arrow">↗</span><p class="project-description">A practice storefront focused on recreating a familiar layout with HTML and CSS.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>Responsive UI</span></div><p class="project-footnote">Project details and source link can be added here.</p></div></article>
+        <article class="project-card"><div class="project-visual cinema-visual"><div class="visual-label">WEB / PRACTICE</div><div class="cinema-window"><div class="cinema-brand">N<span>●</span></div><div class="cinema-copy"><small>FEATURED</small><strong>Stories worth<br>staying in for.</strong><span>▶　Explore titles</span></div><div class="cinema-sheets"><i></i><i></i><i></i><i></i><i></i></div></div></div><div class="project-info"><div><p class="project-type">WEB DEVELOPMENT PRACTICE</p><h3>Netflix UI Clone</h3></div><span class="project-arrow">↗</span><p class="project-description">A streaming-inspired interface built as a learning project.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><p class="project-footnote">Project details and source link can be added here.</p></div></article>
+      </div>
+    </section>
+
+     <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><div><p class="eyebrow">04 / SAY HELLO</p><h2>Good things start<br>with a <span>conversation.</span></h2><p class="contact-copy">Have a project idea, learning resource, or opportunity to share? I'd be glad to hear from you.</p></div><div class="contact-card"><span class="contact-spark">✳</span><p>FIND ME ONLINE</p><a href="#contact" data-email-link>Email me <span>↗</span></a><small class="contact-hint">Add your email address in <code>script.js</code>.</small><div class="social-links"><a href="#" data-profile="github">GitHub ↗</a><a href="#" data-profile="linkedin">LinkedIn ↗</a></div><small class="contact-hint">Add your profile links in <code>script.js</code>.</small></div></div></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">S</span><span>SAGIL<span class="brand-dot">.</span></span></a><span>Made with curiosity and code.</span><span>© <span id="year"></span> Sagil Zulfequar</span></footer>
+</body>
+</html>
