@@ -1,10 +1,3 @@
-// Add your real contact details below before publishing the portfolio.
-const portfolioLinks = {
-  email: "",
-  github: "",
-  linkedin: ""
-};
-
 document.querySelector("#year").textContent = new Date().getFullYear();
 
 const menuButton = document.querySelector(".menu-toggle");
@@ -25,21 +18,3 @@ navigation.querySelectorAll("a").forEach((link) => {
   });
 });
 
-const emailLink = document.querySelector("[data-email-link]");
-if (portfolioLinks.email && !portfolioLinks.email.startsWith("your-")) {
-  emailLink.href = `mailto:${portfolioLinks.email}`;
-  emailLink.nextElementSibling.hidden = true;
-} else {
-  emailLink.addEventListener("click", (event) => event.preventDefault());
-}
-
-document.querySelectorAll("[data-profile]").forEach((link) => {
-  const url = portfolioLinks[link.dataset.profile];
-  if (url) {
-    link.href = url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-  } else {
-    link.hidden = true;
-  }
-});
