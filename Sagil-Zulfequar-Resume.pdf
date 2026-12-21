@@ -6,7 +6,7 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] >>
 endobj
 4 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
@@ -15,12 +15,14 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<< /Length 3033 >>
+<< /Length 3151 >>
 stream
 BT 0.12 0.19 0.27 rg /F2 29 Tf 44 776 Td (Sagil Zulfequar) Tj ET
 BT 0.12 0.19 0.27 rg /F1 12 Tf 44 750 Td (B.Tech student in Information Technology   /   Ghaziabad, India) Tj ET
 BT 0.02 0.39 0.38 rg /F2 11 Tf 44 724 Td (GitHub) Tj ET
 BT 0.02 0.39 0.38 rg /F2 11 Tf 154 724 Td (LinkedIn) Tj ET
+BT 0.02 0.39 0.38 rg /F2 11 Tf 264 724 Td (LeetCode) Tj ET
+BT 0.02 0.39 0.38 rg /F2 11 Tf 374 724 Td (CodeChef) Tj ET
 BT 0.02 0.39 0.38 rg /F2 11 Tf 44 685 Td (EDUCATION) Tj ET
 0.70 0.81 0.82 RG 44 677 m 550 677 l S
 BT 0.12 0.19 0.27 rg /F2 14 Tf 44 654 Td (Raj Kumar Goel Institute of Technology, Ghaziabad) Tj ET
@@ -62,26 +64,34 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [154 722 244 737] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/md-sagil-1b210936b/) >> >>
 endobj
 9 0 obj
-<< /Type /Annot /Subtype /Link /Rect [44 307 184 322] /Border [0 0 0] /A << /S /URI /URI (https://github.com/mdsagil/Myntra-clone) >> >>
+<< /Type /Annot /Subtype /Link /Rect [264 722 354 737] /Border [0 0 0] /A << /S /URI /URI (https://leetcode.com/u/mdsagil/) >> >>
 endobj
 10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [374 722 464 737] /Border [0 0 0] /A << /S /URI /URI (https://www.codechef.com/users/mdsagil82) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [44 307 184 322] /Border [0 0 0] /A << /S /URI /URI (https://github.com/mdsagil/Myntra-clone) >> >>
+endobj
+12 0 obj
 << /Type /Annot /Subtype /Link /Rect [44 208 184 223] /Border [0 0 0] /A << /S /URI /URI (https://github.com/mdsagil/mdsagil-portfolio) >> >>
 endobj
 xref
-0 11
+0 13
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000286 00000 n 
-0000000356 00000 n 
-0000000431 00000 n 
-0000003515 00000 n 
-0000003654 00000 n 
-0000003815 00000 n 
-0000003967 00000 n 
+0000000300 00000 n 
+0000000370 00000 n 
+0000000445 00000 n 
+0000003647 00000 n 
+0000003786 00000 n 
+0000003947 00000 n 
+0000004092 00000 n 
+0000004247 00000 n 
+0000004400 00000 n 
 trailer
-<< /Size 11 /Root 1 0 R >>
+<< /Size 13 /Root 1 0 R >>
 startxref
-4125
+4558
 %%EOF
