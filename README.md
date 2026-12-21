@@ -1,3 +1,5 @@
+![mdsagil-portfolio project banner](./.github/cover.svg)
+
 # Md Sagil | Developer portfolio
 
 [Visit my portfolio](http://www.sagil.tech/) · [View my résumé](Md-Sagil-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/md-sagil-1b210936b/)
